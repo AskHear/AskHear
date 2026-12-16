@@ -1,36 +1,48 @@
 <div align="center">
-  <img src="./assets/tech-banner.svg" alt="Ask·Heart — Backend, Full-Stack, AI" width="100%">
+  <img src="./assets/tech-banner.svg" alt="Ask·Heart — Backend · Full-Stack · AI" width="100%">
   <br><br>
   <strong>Backend · Full-Stack · AI Developer</strong><br>
-  <sub>后端开发 · 全栈开发 · AI 开发</sub>
+  <sub>后端开发 &nbsp; / &nbsp; 全栈开发 &nbsp; / &nbsp; AI 开发</sub>
   <br><br>
-  <a href="https://github.com/AskHear"><img src="https://img.shields.io/badge/BACKEND-API%20%26%20SYSTEMS-41e7ff?style=for-the-badge&labelColor=0b111b" alt="Backend: APIs and systems"></a>
-  <a href="https://github.com/AskHear"><img src="https://img.shields.io/badge/FULL--STACK-END--TO--END-6ea8ff?style=for-the-badge&labelColor=0b111b" alt="Full-stack development"></a>
-  <a href="https://github.com/AskHear"><img src="https://img.shields.io/badge/AI-APPLIED%20INTELLIGENCE-bd79ff?style=for-the-badge&labelColor=0b111b" alt="AI development"></a>
+  <a href="https://github.com/AskHear?tab=repositories">⌘ &nbsp; EXPLORE REPOSITORIES</a>
+  &nbsp;&nbsp;·&nbsp;&nbsp;
+  <a href="https://github.com/AskHear">↗ &nbsp; GITHUB PROFILE</a>
 </div>
 
 ---
 
-## `01` / PROFILE
+### `01` &nbsp; THE DEVELOPER
 
-> **Ask·Heart** — focused on backend engineering, full-stack development, and AI.
->
-> 专注后端工程、全栈开发与 AI 应用探索。
+**Ask·Heart** — exploring the space between dependable backend systems, thoughtful full-stack products, and applied AI.
 
-## `02` / FOCUS AREAS
+专注后端系统、全栈产品与 AI 应用的开发和探索。
 
-<table>
+### `02` &nbsp; AREAS OF INTEREST
+
+<table width="100%">
   <tr>
-    <td width="33%" valign="top"><strong>01 // BACKEND</strong><br><sub>APIs · Services · Systems</sub></td>
-    <td width="33%" valign="top"><strong>02 // FULL-STACK</strong><br><sub>End-to-end product development</sub></td>
-    <td width="33%" valign="top"><strong>03 // AI</strong><br><sub>Applied AI and intelligent applications</sub></td>
+    <td width="33%" valign="top">
+      <h3>⌘ &nbsp; Backend</h3>
+      <sub>FOUNDATIONS & SYSTEMS</sub><br><br>
+      Reliable services, APIs, and the engineering behind them.
+    </td>
+    <td width="33%" valign="top">
+      <h3>◈ &nbsp; Full-Stack</h3>
+      <sub>PRODUCTS END TO END</sub><br><br>
+      Connecting user experiences with robust application systems.
+    </td>
+    <td width="33%" valign="top">
+      <h3>✳ &nbsp; Applied AI</h3>
+      <sub>INTELLIGENCE IN PRACTICE</sub><br><br>
+      Exploring useful ways to bring AI into software and workflows.
+    </td>
   </tr>
 </table>
 
-## `03` / REPOSITORIES
+### `03` &nbsp; PROJECT TRANSMISSION
 
-Explore the [public repository index](https://github.com/AskHear?tab=repositories) for current projects and experiments.
+Browse the [public repository index](https://github.com/AskHear?tab=repositories) for current work and experiments.
 
 <div align="center">
-  <sub><code>BUILD</code> &nbsp; / &nbsp; <code>ITERATE</code> &nbsp; / &nbsp; <code>SHIP</code></sub>
+  <sub><code>STAY CURIOUS</code> &nbsp; ━ &nbsp; <code>MAKE IT USEFUL</code> &nbsp; ━ &nbsp; <code>KEEP BUILDING</code></sub>
 </div>

@@ -1,45 +1,33 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="380" viewBox="0 0 1280 380" role="img" aria-labelledby="title desc">
-  <title id="title">Ask·Heart developer profile</title>
-  <desc id="desc">A dark futuristic banner with cyan and violet circuit lines.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="420" viewBox="0 0 1280 420" role="img" aria-labelledby="title desc">
+  <title id="title">Ask·Heart — Backend, Full-Stack, AI</title>
+  <desc id="desc">A cinematic midnight-blue interface with a luminous cyan and violet orbital motif.</desc>
   <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#070b12"/>
-      <stop offset="0.55" stop-color="#0a1422"/>
-      <stop offset="1" stop-color="#101026"/>
-    </linearGradient>
-    <linearGradient id="neon" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#41e7ff"/>
-      <stop offset="0.55" stop-color="#6ea8ff"/>
-      <stop offset="1" stop-color="#bd79ff"/>
-    </linearGradient>
-    <radialGradient id="glow" cx="82%" cy="42%" r="58%">
-      <stop offset="0" stop-color="#5e54ff" stop-opacity=".22"/>
-      <stop offset="1" stop-color="#0a1422" stop-opacity="0"/>
-    </radialGradient>
-    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
-      <path d="M36 0H0V36" fill="none" stroke="#5bdfff" stroke-opacity=".08" stroke-width="1"/>
-    </pattern>
-    <filter id="soft-glow" x="-40%" y="-40%" width="180%" height="180%">
-      <feGaussianBlur stdDeviation="5" result="blur"/>
-      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
-    </filter>
+    <linearGradient id="base" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#070b13"/><stop offset=".58" stop-color="#0a1422"/><stop offset="1" stop-color="#17112a"/></linearGradient>
+    <linearGradient id="edge" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#40e8ff"/><stop offset=".52" stop-color="#718cff"/><stop offset="1" stop-color="#d273ff"/></linearGradient>
+    <linearGradient id="title-fill" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#5aeaff"/><stop offset=".56" stop-color="#9bc9ff"/><stop offset="1" stop-color="#d99aff"/></linearGradient>
+    <radialGradient id="ambient"><stop stop-color="#5b55ff" stop-opacity=".2"/><stop offset="1" stop-color="#111827" stop-opacity="0"/></radialGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#80cfff" stroke-opacity=".075"/></pattern>
+    <filter id="glow" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="8" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
   </defs>
-  <rect width="1280" height="380" rx="24" fill="url(#bg)"/>
-  <rect width="1280" height="380" rx="24" fill="url(#glow)"/>
-  <rect width="1280" height="380" rx="24" fill="url(#grid)"/>
-  <path d="M0 32H420L454 66H790M1280 330H1010L982 302H850" fill="none" stroke="url(#neon)" stroke-opacity=".7" stroke-width="2"/>
-  <path d="M0 348H250L278 320H400M1280 54H1110L1080 84H980" fill="none" stroke="#47e6ff" stroke-opacity=".35" stroke-width="1.5"/>
-  <path d="M895 90h76v54h-76zM1000 90h76v54h-76zM1105 90h76v54h-76z" fill="#0d1828" stroke="#5bdfff" stroke-opacity=".28"/>
-  <path d="M913 116h40M1018 116h40M1123 116h40" stroke="url(#neon)" stroke-width="3" stroke-linecap="round"/>
-  <circle cx="1038" cy="252" r="88" fill="none" stroke="#6e75ff" stroke-opacity=".22"/>
-  <circle cx="1038" cy="252" r="62" fill="none" stroke="#53e6ff" stroke-opacity=".38" stroke-dasharray="5 9"/>
-  <circle cx="1038" cy="252" r="9" fill="#55e9ff" filter="url(#soft-glow)"/>
-  <path d="M1038 164v30m0 116v30m-88-88h30m116 0h30m-150-62 22 22m80 80 22 22m0-124-22 22m-80 80-22 22" stroke="#55e9ff" stroke-opacity=".45"/>
-  <text x="78" y="90" fill="#7f9bb5" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15" letter-spacing="4">SYSTEM PROFILE // ASKHEAR</text>
-  <text x="74" y="190" fill="url(#neon)" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="66" font-weight="800" letter-spacing="2">ASK·HEART</text>
-  <path d="M80 214H650" stroke="url(#neon)" stroke-width="2" opacity=".8"/>
-  <text x="80" y="258" fill="#e6f4ff" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="22" letter-spacing="2">BACKEND  /  FULL-STACK  /  AI</text>
-  <text x="80" y="304" fill="#8fa9c2" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="17">Building at the intersection of systems, products, and intelligence.</text>
-  <text x="80" y="344" fill="#4de5ff" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" letter-spacing="3">BUILD  ·  ITERATE  ·  SHIP</text>
-  <text x="1178" y="352" text-anchor="end" fill="#71839c" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12">01 / 01</text>
+  <rect width="1280" height="420" rx="26" fill="url(#base)"/>
+  <rect width="1280" height="420" rx="26" fill="url(#ambient)"/>
+  <rect width="1280" height="420" rx="26" fill="url(#grid)"/>
+  <path d="M0 54h344l34 34h210m692 278h-205l-35-35h-160" fill="none" stroke="url(#edge)" stroke-width="2" opacity=".8"/>
+  <path d="M0 366h190l27-27h94m969-279h-120l-27 27h-92" fill="none" stroke="#55dfff" stroke-width="1.5" opacity=".35"/>
+  <circle cx="1000" cy="222" r="138" fill="none" stroke="#6577ff" stroke-opacity=".18"/>
+  <circle cx="1000" cy="222" r="108" fill="none" stroke="#56ddff" stroke-opacity=".5" stroke-width="1.5" stroke-dasharray="2 9"/>
+  <circle cx="1000" cy="222" r="78" fill="#0a1424" fill-opacity=".65" stroke="url(#edge)" stroke-opacity=".45"/>
+  <circle cx="1000" cy="222" r="54" fill="none" stroke="#708cff" stroke-opacity=".35"/>
+  <path d="M1000 94v46m0 164v46m-128-128h46m164 0h46m-218-90 32 32m116 116 32 32m0-180-32 32m-116 116-32 32" stroke="#61e4ff" stroke-opacity=".45"/>
+  <circle cx="1000" cy="222" r="9" fill="#68edff" filter="url(#glow)"/>
+  <circle cx="1110" cy="145" r="4" fill="#d273ff"/><circle cx="900" cy="300" r="3" fill="#5aeaff"/>
+  <path d="M844 120h72v38h-72zm88 0h72v38h-72zm88 0h72v38h-72z" fill="#101b2c" stroke="#54dfff" stroke-opacity=".25"/>
+  <path d="M860 139h39m49 0h39m49 0h39" stroke="url(#edge)" stroke-width="3" stroke-linecap="round"/>
+  <text x="78" y="104" fill="#8ba7c2" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14" letter-spacing="4">INDEPENDENT DEVELOPER  /  PROFILE 001</text>
+  <text x="72" y="205" fill="url(#title-fill)" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="72" font-weight="800" letter-spacing="1">ASK·HEART</text>
+  <path d="M80 231h590" stroke="url(#edge)" stroke-width="2"/>
+  <text x="80" y="278" fill="#e6f4ff" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="21" letter-spacing="2">BACKEND  ·  FULL-STACK  ·  AI</text>
+  <text x="80" y="320" fill="#a5b7ca" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="18">Engineering useful things, from reliable systems to intelligent products.</text>
+  <text x="80" y="357" fill="#57e3ff" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14" letter-spacing="3">BUILD WITH CURIOSITY  /  SHIP WITH PURPOSE</text>
+  <text x="1198" y="384" text-anchor="end" fill="#71839c" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" letter-spacing="2">ASKHEAR // 2026</text>
 </svg>
