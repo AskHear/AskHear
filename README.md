@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./assets/tech-banner.svg" alt="Ask·Heart — Backend · Full-Stack · AI" width="100%">
+  <img src="./assets/tech-banner.svg?rev=2" alt="Ask·Heart — Backend · Full-Stack · AI" width="100%">
   <br><br>
   <strong>Backend · Full-Stack · AI Developer</strong><br>
   <sub>后端开发 &nbsp; / &nbsp; 全栈开发 &nbsp; / &nbsp; AI 开发</sub>
